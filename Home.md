@@ -1,6 +1,5 @@
 # Welcome to the Accessibility Tool wiki!
 
-## Overview
 Accessibility Tool is an automated Android testing tool that is integrated multiple modules to report usability and accessibility issues. The main objective is to automatically detect accessibility issues of given APKs on multiple devices with multiple device settings.
 
 Following features have been provided by our tool:
