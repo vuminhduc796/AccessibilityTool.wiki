@@ -31,5 +31,5 @@ Adding APKs into `./input`, the APK name must not contain spaces or special char
 
 If this is your first time with Accessibility Tool you might want to read the following pages:
 
-- [CLI-Usage](https://github.com/hex808/Test/wiki/CLI-Usage)
-- [Config File](https://github.com/hex808/Test/wiki/Config-File)
+- [CLI Usage](https://github.com/vuminhduc796/AccessibilityTool/wiki/CLI-Usage)
+- [Config File](https://github.com/vuminhduc796/AccessibilityTool/wiki/Config-File)
