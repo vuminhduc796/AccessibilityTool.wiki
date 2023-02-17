@@ -32,15 +32,9 @@ sdk_platform_path:
 ```
 
 ## Auto-login settings
-Testers are recommended to manually authenticate for the app. Alternatively, tester can set up auto-login configs.
-1. For Facebook:
-```yaml
-auto-login:
-  activity: .ui.authentication.mediaauth.AuthActivity
-  method: facebook
-  packageName: com.Alltrails.alltrails
-```
-2. For username and password:
+Testers are recommended to manually authenticate for the app. Alternatively, teste set up auto-login configs.
+
+1. For username and password:
 ```yaml
 auto-login:
   method: pass
@@ -49,12 +43,7 @@ auto-login:
   activity: .ui.authentication.mediaauth.AuthActivity
   packageName: com.Alltrails.alltrails
 ```
-## Facebook account setting
-```yaml
-default_facebook: # default Facebook account
-  password: '<password>'
-  username: '<username>'
-```
+
 ## Emulator Settings
 ### Default emulators
 ```yaml
