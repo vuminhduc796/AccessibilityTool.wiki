@@ -4,10 +4,10 @@ Accessibility Tool is an automated Android testing tool that is integrated multi
 
 Following features have been provided by our tool:
 
-- Generating screenshots and transition graphs for testing application.
-- Generating accessibility reports for each screen in the application via Google Accessibility Scanner.
+- Generating screenshots and transition graphs for testing applications.
+- Generating accessibility reports for each screen in the application via [Google Accessibility Scanner](https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.auditor&hl=en&gl=US).
 - Reporting bug and crash logs.
-- Detecting GUI visual defects via Owleyes.
+- Detecting GUI visual defects via [Owleyes](https://github.com/franklinbill/OwlEye).
 
 ## Get Started
 
