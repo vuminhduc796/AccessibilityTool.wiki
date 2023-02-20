@@ -130,8 +130,6 @@ Options:
   --pass, --p TEXT      Format:[username:password:activity:package_name], set
                         up [username] , [password], [activity] and
                         [package_name] for the apk in the config file.
-  --facebook, --f TEXT  Format:[activity:package_name], set up [activity] and
-                        [package_name] for the apk in the config file.
   --setting TEXT        Format:[username:password], set up default [username]
                         and [password] for logging in to the facebook.
   --delete, --d         Deletes auto-login configs.
